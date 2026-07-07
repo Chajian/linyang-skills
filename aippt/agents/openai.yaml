@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI PPT Generator"
+  short_description: "Generate PPT from templates with AI images"
+  default_prompt: "Use $aippt to generate a presentation from"

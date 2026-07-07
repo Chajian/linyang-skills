@@ -1,0 +1,10 @@
+{
+  "example-db": {
+    "host": "localhost",
+    "user": "readonly_user",
+    "password": "change-me",
+    "port": 3306,
+    "db": "example"
+  }
+}
+

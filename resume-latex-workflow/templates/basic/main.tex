@@ -1,0 +1,68 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{iftex}
+\usepackage{titlesec}
+\ifXeTeX
+  \usepackage{fontspec}
+  \usepackage{xeCJK}
+  \defaultfontfeatures{Ligatures=TeX}
+  \IfFontExistsTF{Consolas}{\setmonofont{Consolas}}{\IfFontExistsTF{Courier New}{\setmonofont{Courier New}}{}}
+  \IfFontExistsTF{Microsoft YaHei}{
+    \setCJKmainfont{Microsoft YaHei}
+    \setCJKsansfont{Microsoft YaHei}
+    \setCJKmonofont{Microsoft YaHei}
+  }{
+    \IfFontExistsTF{SimSun}{
+      \setCJKmainfont{SimSun}
+      \setCJKsansfont{SimSun}
+      \setCJKmonofont{SimSun}
+    }{
+      \IfFontExistsTF{FandolSong-Regular}{
+        \setCJKmainfont{FandolSong-Regular}
+        \setCJKsansfont{FandolSong-Regular}
+        \setCJKmonofont{FandolSong-Regular}
+      }{}
+    }
+  }
+\fi
+\setlist[itemize]{noitemsep, topsep=2pt, leftmargin=1.2em}
+\titleformat{\section}{\large\bfseries}{}{0pt}{}[\titlerule]
+\pagenumbering{gobble}
+
+\begin{document}
+
+\begin{center}
+    {\LARGE \textbf{__NAME__}}\\
+    __CONTACT_LINE__
+\end{center}
+
+\section{Profile}
+__PROFILE_TEXT__
+
+\section{Experience}
+\begin{itemize}
+    \item TODO: Add work experience bullets.
+\end{itemize}
+
+\section{Projects}
+\begin{itemize}
+    \item TODO: Add project highlights.
+\end{itemize}
+
+\section{Skills}
+\begin{itemize}
+    \item TODO: Add skills.
+\end{itemize}
+
+\section{Imported Draft}
+\begingroup
+\small
+\sloppy
+\begin{verbatim}
+__EXTRACTED_TEXT_BLOCK__
+\end{verbatim}
+\endgroup
+
+\end{document}

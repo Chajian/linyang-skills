@@ -1,0 +1,4 @@
+[submodule "AIPPT-Enterprise"]
+	path = AIPPT-Enterprise
+	url = https://github.com/Ceeon/AIPPT-Enterprise.git
+

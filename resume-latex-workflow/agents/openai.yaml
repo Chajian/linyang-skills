@@ -1,0 +1,3 @@
+interface:
+  display_name: "Resume LaTeX Workflow"
+  short_description: "Edit, initialize, and compile LaTeX resume projects with compile detection and PDF bootstrap support"
